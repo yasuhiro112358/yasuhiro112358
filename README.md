@@ -1,35 +1,36 @@
-<!---
-yasuhiro112358/yasuhiro112358 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Yasuhiro WATANABE
 
-# Yasuhiro W
-Hi, I'm Yasuhiro, an aspiring programmer!
+I build small tools for developers and AI workflows,
+and write about what broke and how I fixed it.
 
-After building a career in the railway infrastructure industry, I'm now focusing on sharpening my IT skills and beginning a new career in the IT industry.
+## Small projects
 
-Additionally, I'm capable of handling English and Japanese translation tasks, so feel free to reach out if you need any assistance!
+| Project | What it is | Tech |
+| --- | --- | --- |
+| [ai-agent-toolkit](https://github.com/yasuhiro112358/ai-agent-toolkit) | Reusable prompts, skills and agents for AI workflows | Python |
+| [DocsSearch](https://github.com/yasuhiro112358/docs-search) | Chrome extension that searches multiple official docs at once ([Web Store](https://chromewebstore.google.com/detail/docssearch/fkekhmafjhnpgakmdhnjigmmjmcjbgma)) | JavaScript |
+| [laravel-11-project-snippets](https://github.com/yasuhiro112358/laravel-11-project-snippets) | Laravel 11 snippets for VS Code | JavaScript |
 
-## Experiences
-- Developed a web app (Laravel | PHP | JavaScript | OpenAI API | Google API)
-- Developed a program for the time-history vibration analysis of buildings (MATLAB | Fortran)
-- Created automation programs for office tasks (VBA)
-- Lived in Sydney, Australia for a year for:
-- Research on effective and efficient English learning methods using SRS (Spaced Repetition System)
-- Research on English learning methods using generative AI
+## Research
 
-## Skills
-- Languages: PHP | JavaScript | Python | Java | C# | C | VBA | MATLAB | Fortran | SQL | HTML/CSS
-- Databases: MySQL | SQLite
-- Frameworks: Laravel | Google Chrome Extension
-- Infrastructures: AWS EC2 | AWS RDS | Docker | MAMP | Xserver
+In graduate school, I studied how to estimate the seismic response
+of earthquake-damaged reinforced concrete buildings,
+using observation data and numerical analysis (MATLAB, Fortran).
 
-## Portfolio
-https://newtralize.com/
+## Stack
 
-## GitHub Readme Stats
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, PHP |
+| Web | Laravel, Tailwind CSS |
+| Tools | Docker |
+| AI | Claude Code, OpenClaw |
+| Also used | C/C++, Java, C#, MATLAB, Fortran, VBA |
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=yasuhiro112358&hide=prs,issues,contribs&show_icons=true&hide_rank=true&rank_icon=percentile)](https://github.com/anuraghazra/github-readme-stats)
+## Writing
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yasuhiro112358&size_weight=0.5&count_weight=0.5&layout=pie&langs_count=20&hide=pug,blade,hack,procfile,Vim%20Script)](https://github.com/anuraghazra/github-readme-stats)
+- [Zenn](https://zenn.dev/nabeyasu) (in Japanese)
 
+## Background
+
+I started in architecture and moved into software.
