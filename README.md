@@ -23,6 +23,7 @@ using observation data and numerical analysis (MATLAB, Fortran).
 | --- | --- |
 | Languages | TypeScript, JavaScript, Python, PHP |
 | Web | Laravel, Tailwind CSS |
+| Databases | Supabase, MySQL, SQLite |
 | Tools | Docker |
 | AI | Claude Code, OpenClaw |
 | Also used | C/C++, Java, C#, MATLAB, Fortran, VBA |
