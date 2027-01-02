@@ -8,8 +8,8 @@ and write about what broke and how I fixed it.
 | Project | What it is | Tech |
 | --- | --- | --- |
 | [ai-agent-toolkit](https://github.com/yasuhiro112358/ai-agent-toolkit) | Reusable prompts, skills and agents for AI workflows | Python |
-| [DocsSearch](https://github.com/yasuhiro112358/docs-search) | Chrome extension that searches multiple official docs at once ([Web Store](https://chromewebstore.google.com/detail/docssearch/fkekhmafjhnpgakmdhnjigmmjmcjbgma)) | JavaScript |
-| [laravel-11-project-snippets](https://github.com/yasuhiro112358/laravel-11-project-snippets) | Laravel 11 snippets for VS Code | JavaScript |
+| [DocsSearch](https://chromewebstore.google.com/detail/docssearch/fkekhmafjhnpgakmdhnjigmmjmcjbgma) | Chrome extension that searches multiple official docs at once | JavaScript |
+| [laravel-11-project-snippets](https://marketplace.visualstudio.com/items?itemName=nabeyasu112358.laravel-11-project-snippets) | Laravel 11 snippets for VS Code | JavaScript |
 
 ## Research
 
